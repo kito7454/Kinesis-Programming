@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "KinesisStages": {
+      "commandName": "Project",
+      "commandLineArgs": "70400554 1 45 2 45"
+    }
+  }
+}

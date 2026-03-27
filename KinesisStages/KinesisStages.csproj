@@ -1,0 +1,28 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+	<PropertyGroup>
+		<TargetFramework>net48</TargetFramework>
+		<LangVersion>latest</LangVersion>
+		<!-- enables C# 8+ -->
+		<Nullable>enable</Nullable>
+		<!-- optional, you can drop this -->
+		<UseWPF>true</UseWPF>
+		<!-- pulls PresentationFramework, etc. -->
+		<!-- Ensure the output type is console (or WinExe) as you need -->
+		<OutputType>Exe</OutputType>
+	</PropertyGroup>
+	<ItemGroup>
+	  <Reference Include="Thorlabs.MotionControl.Benchtop.StepperMotorCLI">
+	    <HintPath>bin\Debug\net48\Thorlabs.MotionControl.Benchtop.StepperMotorCLI.dll</HintPath>
+	  </Reference>
+	  <Reference Include="Thorlabs.MotionControl.Benchtop.StepperMotorUI">
+	    <HintPath>bin\Debug\net48\Thorlabs.MotionControl.Benchtop.StepperMotorUI.dll</HintPath>
+	  </Reference>
+	  <Reference Include="Thorlabs.MotionControl.DeviceManagerCLI">
+	    <HintPath>bin\Debug\net48\Thorlabs.MotionControl.DeviceManagerCLI.dll</HintPath>
+	  </Reference>
+	  <Reference Include="Thorlabs.MotionControl.GenericMotorCLI">
+	    <HintPath>bin\Debug\net48\Thorlabs.MotionControl.GenericMotorCLI.dll</HintPath>
+	  </Reference>
+	</ItemGroup>
+
+</Project>
